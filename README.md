@@ -1,1 +1,1 @@
-# BE-MajorProjcet
+# BE-MajorProject
